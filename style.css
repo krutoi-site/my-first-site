@@ -1,1 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #faf3e8;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
 
+
+/* main */
+main li {
+    color: #333333;
+}
+.type {
+    font-variant: small-caps;
+    color: #1f4d3a;
+    font-size: xx-large;
+}
+/* main */
+
+
+/* header */ 
+header {
+    text-align: center;
+}
+header h1 {
+    color: #1f4d3a;
+    font-variant: small-caps;
+    font-size: 36px;
+}
+header h3 {
+    font-family: cursive;
+}
+/* header */
+
+
+/* footer */
+footer a {
+    text-decoration: none;
+    color: #1f4d3a;
+}
+/* footer */
+
+
+/* Карточка */
+.category {
+    padding: 20px;
+    margin: 16px;
+    border-radius: 12px;
+    border: 1px solid #e0d8c8;
+    background-color: white;
+}
+main{
+    max-width: 900px;
+    margin: 0 auto;
+}
+/* Карточка */
