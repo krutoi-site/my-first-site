@@ -3,33 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Меню ресторана</title>
+  <link rel="stylesheet" href="style.css">
+  <title>Монастырь</title>
 </head>
 <body>
-  <header>
-    <h1>Меню ресторана</h1>
-    <p>Добро пожаловать! Здесь собраны блюда, которые мы готовили на технологии.</p>
-  </header>
+    <header>
+        <h1>Меню ресторана</h1>
+        <h3>Добро пожаловать! Здесь будут собраны блюда, которые мы готовили на технологии и не только!</h3>
+    </header>
+    
+    <main>
+        <section class="category">
+            <div class="category-header">
+                <h2 class="type">Молочные блюда</h2>
+                <button>▼</button>
+            </div>
+            <ul class="dish">
+                <li>"Вязкий восторг" — Манная каша</li>
+            </ul>
+        </section>
 
-  <main>
-    <section>
-      <h2>Молочные блюда</h2>
-      <ul>
-        <li>«Зайчья радость» — манная каша</li>
-      </ul>
-    </section>
+        <section class="category">
+            <div class="category-header">
+                <h2 class="type">Творожные блюда</h2>
+                <button>▼</button>
+            </div>
+            <ul class="dish">
+                <li>"Облачко творожное" — запеканка</li>
+            </ul>
+        </section>
+    </main>
 
-    <section>
-      <h2>Творожные блюда</h2>
-      <ul>
-        <li>«Солнечные кружочки» — сырники</li>
-        <li>«Творожное облако» — запеканка</li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <p>FAQ | RU</p>
-  </footer>
+    <footer>
+        <a href="#">FAQ</a>
+        <button>RU</button>
+        <p class="version">v1.0</p>
+    </footer>
 </body>
 </html>
