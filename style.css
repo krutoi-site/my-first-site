@@ -14,8 +14,9 @@ main li {
 }
 .type {
     font-variant: small-caps;
-    color: #1f4d3a;
+    color: #1f4d3a; /* теория цвета */
     font-size: xx-large;
+    display: inline;
 }
 /* main */
 
@@ -32,14 +33,44 @@ header h1 {
 header h3 {
     font-family: cursive;
 }
+#p1 {
+    font-family: Impact, sans-serif;
+    width: 10px;
+}
+#p2 {
+    font-family: Impact, sans-serif;
+    width: 100px;
+    height: 5px;
+}
+header p {
+    display: none;
+}
 /* header */
 
 
 /* footer */
 footer a {
     text-decoration: none;
-    color: #1f4d3a;
+    color: #145e5e;
 }
+footer button:hover {
+    background: linear-gradient(#3b63d6, #9b55c6, #f648ac, #eb6a7c, #e28f48); /* Градиент ГТА 6 */
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    border: 2px solid #b9a886;
+}
+/*
+.support {
+    margin-left: 5px;
+}
+.info {
+    margin-right: 5px;
+}
+*/
 /* footer */
 
 
@@ -51,8 +82,28 @@ footer a {
     border: 1px solid #e0d8c8;
     background-color: white;
 }
-main{
+.kart {
     max-width: 900px;
     margin: 0 auto;
 }
+.dish {
+    list-style: none;
+}
+.kart li {
+    border: 1px solid #d1c7b0;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 5px;
+    margin-left: -50px;
+}
 /* Карточка */
+
+
+
+/*TEST*/
+footer section {
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+/*TEST*/
